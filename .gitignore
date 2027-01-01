@@ -1,0 +1,64 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+Personal_Finance_Journal_backup.ipynb
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+check_duplicates.py
+check_references.py
+
+# Local database and audit reports
+connection_report.txt
+function_report.txt
+sql_audit_report.txt
+sql_execution_report.txt
+
+# Local exports - transaction data
+fintrack_transactions.csv
+fintrack_transactions.json
+fintrack_transactions.xlsx
+fintrack_financial_summary.csv
+fintrack_category_summary.csv
+
+# Analytics CSV reports - excluded until refreshed
+analytics/*.csv
+
+# Outdated root-level analytics reports
+/category_expense_report.csv
+/expense_statistics_report.csv
+/fintrack_final_analytics_report.csv
+/fintrack_kpi_report.csv
+
+/fintrack_kpi_dashboard.png
+
+# Exclude redundant root-level charts
+/category_expense_chart.png
+/financial_distribution.png
+/financial_overview.png
+/fintrack_dashboard.png
+/fintrack_final_analytics_dashboard.png
+/fintrack_financial_overview.png
+/transaction_scatter_plot.png
